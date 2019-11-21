@@ -38,16 +38,14 @@ if __name__ == '__main__':
     customPlot.xAxis.setRange(-1, 1)
     customPlot.yAxis.setRange(0, 1)
 
-
     customPlot.show()
-
 
     # Create and show the form
     # Run the main Qt loop
     res = app.exec_()
     customPlot = None
     sys.exit(res)
-
-
-
 ```
+
+# Screenshot
+![Quadraticdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_quadraticdemo.png)
