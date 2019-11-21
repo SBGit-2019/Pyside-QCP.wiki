@@ -1,6 +1,6 @@
 # Examples and Screenshots
 
-# Python example
+# Python example *Quadraticdemo*
 ```
 from QCustomPlot_PySide import *
 from PySide2 import QtGui
@@ -47,5 +47,4 @@ if __name__ == '__main__':
     sys.exit(res)
 ```
 
-# Screenshot
 ![Quadraticdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_quadraticdemo.png)
