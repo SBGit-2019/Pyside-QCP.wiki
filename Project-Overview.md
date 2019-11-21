@@ -3,7 +3,7 @@
 The [QCustomplot](https://www.qcustomplot.com/)library is an Open Source plotting library build on top of Qt.
 
 ## Version information:
-1. **11/2019: Version 0.1**
+### **11/2019: Version 0.1**
   * Qt 5.12.x
   * QCustomplot 2.01
   * Pyside2 5.12.x
