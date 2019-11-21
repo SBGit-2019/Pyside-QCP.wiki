@@ -1,7 +1,8 @@
 # Examples and Screenshots
 
 # Python example
-`from QCustomPlot_PySide import *
+```
+from QCustomPlot_PySide import *
 from PySide2 import QtGui
 import sys
 import math
@@ -49,4 +50,4 @@ if __name__ == '__main__':
 
 
 
-`
+```
