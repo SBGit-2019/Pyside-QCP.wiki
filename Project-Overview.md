@@ -5,8 +5,6 @@ The [QCustomplot](https://www.qcustomplot.com/)library is an Open Source plottin
 ## Version information:
 11/2019:  Qt 5.15, QCustomplot 2.01
 
-## Linux
+## Samples
 
-## Windows
-
-Samples:
+![Multiaxisdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_multiaxisdemo.png)
