@@ -12,3 +12,6 @@ The [QCustomplot](https://www.qcustomplot.com/)library is an Open Source plottin
 ## Samples
 
 ![Multiaxisdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_multiaxisdemo.png)
+![Scatterpixmapdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_scatterpixmapdemo.png)
+![Colormapdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_colormapdemo.png)
+![Styleddemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_styleddemo.png)
