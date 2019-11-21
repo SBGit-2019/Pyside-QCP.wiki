@@ -1,0 +1,12 @@
+# This project provices PYthon bindings for the QCustomplot (Qt) library
+
+The [QCustomplot](https://www.qcustomplot.com/)library is an Open Source plotting library build on top of Qt.
+
+## Version information:
+11/2019:  Qt 5.15, QCustomplot 2.01
+
+## Linux
+
+## Windows
+
+Samples:
