@@ -9,6 +9,9 @@ The [QCustomplot](https://www.qcustomplot.com/)library is an Open Source plottin
   * Pyside2 5.12.x
   * cmake-3.13
 
+## Installation
+See [README.md] (https://github.com/SBGit-2019/Pyside-QCP/blob/master/README.md).
+
 ## Samples
 
 ![Multiaxisdemo](https://github.com/SBGit-2019/Pyside-QCP/blob/master/FIG/q_multiaxisdemo.png)
