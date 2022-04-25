@@ -4,9 +4,15 @@ The [QCustomplot](https://www.qcustomplot.com/)library is an Open Source plottin
 
 ## Version information:
 
+### **04/2022: Version 2.1.0 **
+  * Qt 5.15.2.1
+  * QCustomplot 2.1.0
+  * Pyside2 5.15.2
+  * cmake-3.13
+
 ### **04/2022: Version 2.0.1**
   * Qt 5.15.2.1
-  * QCustomplot 2.01
+  * QCustomplot 2.0.1
   * Pyside2 5.15.2
   * cmake-3.13
 
